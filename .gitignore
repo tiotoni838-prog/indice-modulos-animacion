@@ -1,0 +1,24 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+*.iml
+.idea/
+.vscode/
+
+# Carpetas de plataforma generadas por `flutter create` (las crea el flujo de GitHub Actions)
+android/
+ios/
+linux/
+macos/
+windows/
+web/
+
+# Sistema
+.DS_Store
+Thumbs.db
